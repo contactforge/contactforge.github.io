@@ -1,0 +1,76 @@
+{
+  "version": 6,
+  "experience": {
+    "video": "skill-filmstrips.mp4",
+    "poster": "skill-filmstrips.webp",
+    "rows": [
+      "Square prism",
+      "Cylinder",
+      "Softball",
+      "Pen"
+    ],
+    "phases": [
+      0,
+      0.3333333333333333,
+      0.6666666666666666
+    ]
+  },
+  "grid": {
+    "video": "transfer-grid-v6.mp4",
+    "poster": "transfer-grid-v6.webp",
+    "rows": [
+      "Human reference",
+      "ContactForge",
+      "From scratch"
+    ],
+    "budgetColumns": [
+      100,
+      150,
+      200,
+      250
+    ],
+    "actualIterationsContact": [
+      100,
+      150,
+      200,
+      225
+    ],
+    "actualIterationsScratch": [
+      100,
+      150,
+      200,
+      250
+    ],
+    "policyUpdatesContact": [
+      100,
+      150,
+      200,
+      225
+    ],
+    "policyUpdatesScratch": [
+      0,
+      50,
+      100,
+      150
+    ],
+    "duration": 20.666666666666668,
+    "sourceSHA256": [
+      "a9cc4613bc3214821c26b031810a77fbed0d305dd86bf0e18d3587401bd14274",
+      "12c6f467358339fda9adf941b6427d5a7a62334e030ed61a017dceea82edb6e3",
+      "34115ed7d70a899b707952a93c330227df87a9cf1de0f3f867c4a49d945845d2",
+      "ece1f68b4692ff6e46ad8518670cf3154b8102799576608d582acde47d60ce91",
+      "f9e9268514d992e44c375447a1f078ce95251d43f9cb843cc2fb46523fe7b28a",
+      "a883edd53bea754743c0d08f4eb0a06c9bc55e681d6dfc7fb17068e0af3dcf34",
+      "645f15e2634c2e26f9dcccb2d2a473ddd08289d5fb4e710a4faf08cd4073c060",
+      "9854523515bde6449959537f1447916c6f768d5ff3eaa602614c81767e886e3c",
+      "6cccee0fffb81648bd306ce68f03dd0a3314cafbf4803ef6efd7199aa7be7fa7"
+    ],
+    "columns": [
+      100,
+      150,
+      200,
+      250
+    ]
+  },
+  "notes": "Displayed columns use training budgets100/150/200/250, retaining the terminal ContactForge model in the final column. Source checkpoint iterations are recorded in grid metadata. Left film shows three temporal phases of each gallery trajectory."
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ContactForge amortizes dexterous skill learning through a shared contact-centric world model, reusing physical knowledge across human demonstrations.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="ContactForge: Amortizing Dexterous Skill Learning">
+  <meta property="og:description" content="A shared contact-centric world model for efficient dexterous skill acquisition.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://contactforge.github.io/">
+  <meta property="og:image" content="https://contactforge.github.io/assets/teaser.webp">
+  <link rel="canonical" href="https://contactforge.github.io/">
+  <link rel="icon" href="assets/contactforge-shared-model-v3.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=showcase-v11">
+  <title>ContactForge | Shared Contact-Centric World Model</title>
+  <script src="script.js?v=showcase-v12" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container navigation" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="ContactForge home"><img src="assets/contactforge-shared-model-v3.svg" width="36" height="36" alt=""><span class="wordmark">Contact<span>Forge</span></span></a>
+      <div class="nav-links"><a href="#overview">Overview</a><a href="#skills">Explore</a><a href="#results">Results</a><a href="#citation">Citation</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="project-title">
+      <div class="hero-composition">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>Shared contact dynamics.</span><span>New dexterous skills.</span></p>
+          <h1 id="project-title">Contact<span>Forge</span></h1>
+          <p class="paper-title">Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model</p>
+        </div>
+        <figure class="hero-motion">
+          <video id="hero-video" muted loop playsinline preload="none" poster="assets/showcase/hero-poster.webp?v=3" aria-label="Rendered demonstrations of learned Sharpa manipulation skills">
+            <source src="assets/showcase/hero-mobile.mp4?v=3" media="(max-width: 760px)" type="video/mp4">
+            <source src="assets/showcase/hero.mp4?v=3" type="video/mp4">
+          </video>
+          <div class="hero-video-controls"><button class="media-toggle" type="button" id="hero-play" aria-label="Play showcase video" title="Play showcase video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play-icon" d="m9 5 11 7-11 7Z"/><path class="pause-icon" d="M7 5h4v14H7zM15 5h4v14h-4z"/></svg><span class="visually-hidden">Play</span></button></div>
+        </figure>
+      </div>
+      <div class="project-meta"><div class="project-people">
+      <p class="authors"><span>Lifang Liang<sup>*</sup></span><span><a href="https://lycui.com/" target="_blank" rel="noopener">Leiyao Cui</a><sup>*</sup></span><span><a href="https://leleucla.github.io/" target="_blank" rel="noopener">Lecheng Ruan</a><sup>†</sup></span><span><a href="https://zihangzhao.com/" target="_blank" rel="noopener">Zihang Zhao</a><sup>†</sup></span></p>
+      <p class="project-affiliation"><span>HEC Future Lab</span><span>* Equal contributors</span><span>† Corresponding authors</span></p>
+      </div>
+      <div class="hero-actions">
+        <a class="button" href="https://arxiv.org/pdf/2612.11705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z"/><path d="M14 3v5h5M8 13h8M8 17h6"/></svg>PDF</a>
+        <a class="button" href="https://arxiv.org/abs/2612.11705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 14 16M5 20l6-7m3-3 5-6M9 4l6 7-6 9"/></svg>arXiv</a>
+        <a class="button" href="https://github.com/contactforge/ContactForge" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code</a>
+      </div>
+      </div>
+      <figure class="teaser" id="overview">
+        <div class="teaser-scroll"><div class="teaser-compare" id="teaser-compare" style="--reveal: 50%">
+          <div class="teaser-live" aria-label="Four skill trajectories and square-prism learning across training iterations">
+          <span class="compare-label static-label">Illustration</span><span class="compare-label live-label">Recorded motion</span>
+            <div class="experience-clips"><h3>Skill trajectories</h3><div class="experience-film"><div class="experience-labels"><span>Square prism</span><span>Cylinder</span><span>Softball</span><span>Pen</span></div><div id="experience-videos"></div></div></div>
+            <div class="teaser-model"><img src="assets/contactforge-shared-model-v3.svg" width="42" height="42" alt=""><strong>Shared<br>world model</strong></div>
+            <div class="learning-clips"><h3>New skill · square-prism rotation</h3><div class="learning-timeline"><span></span><span>Iter. 100</span><span>Iter. 150</span><span>Iter. 200</span><span>Iter. 250</span></div><div class="learning-board"><div class="method-labels"><span>Reference</span><strong>ContactForge</strong><span>Training<br>from scratch<small class="baseline-note">(using SuperMimic)</small></span></div><div id="learning-rows"></div></div></div>
+          </div>
+          <div class="teaser-static"><img src="assets/teaser.webp" srcset="assets/teaser-640.webp 640w, assets/teaser-1280.webp 1280w, assets/teaser.webp 2400w" sizes="(max-width: 760px) calc(100vw - 32px), 1160px" width="2400" height="882" alt="ContactForge overview: prior skills share contact dynamics to accelerate new-skill learning." fetchpriority="high"></div>
+          <div class="compare-divider" aria-hidden="true"><span>‹ ›</span></div>
+          <input class="compare-range" id="teaser-reveal" type="range" min="0" max="100" value="50" aria-label="Reveal illustration or recorded motion">
+        </div>
+        </div>
+        <div class="teaser-tools"><span>Drag the divider. <span class="mobile-pan-hint">Swipe the figure to pan.</span></span><div><button type="button" id="teaser-play" aria-label="Pause comparison videos">Pause</button><a href="assets/teaser.webp" data-figure="assets/teaser.webp">Full illustration<img class="visually-hidden" src="assets/teaser-640.webp" alt="ContactForge overview illustration"></a></div></div>
+      </figure>
+    </section>
+
+    <section class="summary-band" aria-label="Selected experimental findings">
+      <div class="container highlights">
+        <div><strong>3×</strong><p>lower GPU time</p><span>Joint pick-and-place learning<br>vs. independent SuperMimic</span></div>
+        <div><strong>11.6×</strong><p>lower GPU time</p><span>Unseen in-hand rotation skills<br>vs. SuperMimic from scratch</span></div>
+        <div><strong>100%</strong><p>incremental success rate</p><span>20 pick-and-place and<br>8 unseen in-hand rotation trajectories</span></div>
+      </div>
+    </section>
+
+    <section class="container method-compact" aria-label="Method details">
+      <details class="research-details" id="method" open><summary>How the shared model works</summary><div class="details-content"><p>Policies pool their simulated experience to train one differentiable world model. Each policy then learns through imagined rollouts, while keeping its own control strategy.</p>
+<figure class="wide-figure">
+          <a class="figure-button" href="assets/framework.webp" data-figure="assets/framework.webp" aria-label="Enlarge the ContactForge framework diagram"><img src="assets/framework.webp" srcset="assets/framework-640.webp 640w, assets/framework-1280.webp 1280w, assets/framework.webp 2400w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1224px) calc(100vw - 64px), 1160px" decoding="async" width="2400" height="803" alt="Simulation rollouts feed a shared replay buffer to train a contact-centric world model. Independent policies optimize imagined returns through the frozen world model." loading="lazy"></a>
+          <figcaption>World model learning and policy optimization alternate. During policy updates, the model’s weights stay fixed while gradients flow through its predicted dynamics.</figcaption>
+        </figure>      </div></details>
+    </section>
+
+    <section class="section showcase-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="skills-title">Explore the learned skills</h2></div>
+        <p class="lead narrow">Human demonstration and our policy, synchronized. Drag either view to rotate both.</p>
+        <div id="skill-explorer" class="skill-explorer">
+          <div class="explorer-toolbar">
+            <div class="family-controls" role="group" aria-label="Skill family"><button type="button" data-family="pick_and_place" aria-pressed="false">Pick-and-place</button><button type="button" data-family="in_hand_rotation" aria-pressed="true">In-hand rotation</button></div>
+            <label class="demo-select">Object<select id="demo-select" aria-label="Choose a recorded demonstration"><option>Loading demonstrations…</option></select></label>
+          </div>
+          <div class="explorer-stage" id="explorer-stage">
+            <img class="explorer-poster" id="explorer-poster" src="assets/showcase/rotate_square_subject_01.human-paired-v4.webp" width="960" height="364" loading="lazy" alt="Human demonstration and our policy rotating a large prism">
+            <div id="explorer-canvas" aria-label="Synchronized 3D playback of human demonstration and our policy"></div>
+            <video id="explorer-fallback" controls muted playsinline preload="none" hidden aria-label="Recorded policy replay"></video>
+            <div class="paired-labels"><span>Human demonstration</span><span>Our policy</span></div><span class="visually-hidden" id="demo-title">Large prism</span>
+            <div class="explorer-status" id="explorer-status" role="status">Loading interactive 3D…</div>
+            <button class="reset-view" id="reset-view" type="button" disabled>Reset view</button>
+          </div>
+          <div class="explorer-playback">
+            <button type="button" id="trajectory-play" disabled aria-label="Play trajectory">Play</button>
+            <label class="trajectory-slider"><span class="visually-hidden">Trajectory time</span><input id="trajectory-time" type="range" min="0" max="1" step="0.001" value="0" disabled></label>
+            <output id="trajectory-readout" aria-label="Playback time">0.0 / 0.0 s</output>
+            <label class="speed-select"><span class="visually-hidden">Playback speed</span><select id="trajectory-speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></label>
+          </div>
+          <p class="reference-legend"><span aria-hidden="true"></span>Light purple: reference object</p>
+          <div id="demo-thumbnails" class="demo-thumbnails" role="group" aria-label="Featured demonstrations"></div>
+          <noscript><p>Enable JavaScript to rotate the 3D scene. <a href="assets/showcase/rotate_square_subject_01.human-paired-v4.mp4">Watch a recorded manipulation video.</a></p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container results-compact" id="results" aria-label="Experimental results">
+      <div class="acquisition-results">
+        <article class="acquisition-part" aria-labelledby="joint-title">
+          <h2 id="joint-title">Joint Skill Acquisition</h2>
+          <p class="setting-description">Learn multiple policies together through one shared world model.</p>
+          <p class="setting-size">80 pick-and-place · 52 in-hand rotation trajectories</p>
+          <div class="efficiency-chart"><p class="chart-title">Pick-and-Place</p><div class="efficiency-row"><div><span>SuperMimic</span><span>0.18 GPU-h</span></div><div class="bar-track"><span style="width:100%"></span></div><small>100% success</small></div><div class="efficiency-row"><div><span>ContactForge w/o Contact</span><span>0.12 GPU-h</span></div><div class="bar-track"><span style="width:66.67%"></span></div><small>100% success</small></div><div class="efficiency-row ours-bar"><div><span>ContactForge</span><span>0.06 GPU-h</span></div><div class="bar-track"><span style="width:33.33%"></span></div><small>100% success</small></div></div>
+          <details class="research-details" open><summary>All joint results</summary><div class="details-content"><p class="table-hint">Swipe horizontally to view all results.</p><div class="table-scroll" role="region" aria-label="Joint skill acquisition: success rate and GPU time" tabindex="0"><table><caption>Joint skill acquisition: success rate and GPU time</caption><thead><tr><th rowspan="2" scope="col">Method</th><th colspan="2" scope="colgroup">Pick-and-Place</th><th colspan="2" scope="colgroup">In-Hand Rotation</th></tr><tr><th scope="col">SR (%)</th><th scope="col">TTT (GPU-h)</th><th scope="col">SR (%)</th><th scope="col">TTT (GPU-h)</th></tr></thead><tbody><tr><th scope="row">ManipTrans</th><td>97.5</td><td>1.37</td><td>—</td><td>—</td></tr><tr><th scope="row">SuperMimic</th><td>100</td><td>0.18</td><td>84.6</td><td>0.43</td></tr><tr><th scope="row">ContactForge w/o Contact</th><td>100</td><td>0.12</td><td>80.8</td><td>0.12</td></tr><tr class="ours"><th scope="row">ContactForge (ours)</th><td>100</td><td>0.06</td><td>88.5</td><td>0.10</td></tr></tbody></table></div>
+          </div></details>
+        </article>
+        <article class="acquisition-part" aria-labelledby="incremental-title">
+          <h2 id="incremental-title">Incremental Skill Acquisition</h2>
+          <p class="setting-description">Reuse the learned dynamics to acquire unseen skills.</p>
+          <p class="setting-size">20 pick-and-place · 8 in-hand rotation trajectories</p>
+          <div class="efficiency-chart"><p class="chart-title">In-Hand Rotation</p><div class="efficiency-row"><div><span>SuperMimic</span><span>0.393 GPU-h</span></div><div class="bar-track"><span style="width:100%"></span></div><small>87.5% success</small></div><div class="efficiency-row"><div><span>ContactForge w/o Contact</span><span>0.064 GPU-h</span></div><div class="bar-track"><span style="width:16.3%"></span></div><small>87.5% success</small></div><div class="efficiency-row ours-bar"><div><span>ContactForge</span><span>0.034 GPU-h</span></div><div class="bar-track"><span style="width:8.65%"></span></div><small>100% success</small></div></div>
+          <details class="research-details" open><summary>All incremental results</summary><div class="details-content"><p class="table-hint">Swipe horizontally to view all results.</p><div class="table-scroll" role="region" aria-label="Incremental skill acquisition: success rate and GPU time" tabindex="0"><table><caption>Incremental skill acquisition: success rate and GPU time</caption><thead><tr><th rowspan="2" scope="col">Method</th><th colspan="2" scope="colgroup">Pick-and-Place</th><th colspan="2" scope="colgroup">In-Hand Rotation</th></tr><tr><th scope="col">SR (%)</th><th scope="col">TTT (GPU-h)</th><th scope="col">SR (%)</th><th scope="col">TTT (GPU-h)</th></tr></thead><tbody><tr><th scope="row">SuperMimic</th><td>100</td><td>0.095</td><td>87.5</td><td>0.393</td></tr><tr><th scope="row">ContactForge w/o Contact</th><td>100</td><td>0.035</td><td>87.5</td><td>0.064</td></tr><tr class="ours"><th scope="row">ContactForge (ours)</th><td>100</td><td>0.033</td><td>100</td><td>0.034</td></tr></tbody></table></div><p>A new policy learns through the frozen pretrained world model for 100 iterations, then updates jointly with the model.</p>
+          </div></details>
+        </article>
+      </div>
+      <p class="metric-note">GPU-h per trajectory; lower is better. SR: success rate. TTT: GPU time to termination. Success: 20 mm / 30° object tracking thresholds. Results from the manuscript.</p>
+      <details class="research-details supporting-results" open><summary>Learning curves and contact prediction</summary><div class="details-content"><div class="analysis-grid">
+          <figure>
+            <h3>Faster skill acquisition</h3>
+            <a class="figure-button" href="assets/object_reward.webp" data-figure="assets/object_reward.webp" aria-label="Enlarge the object tracking reward curves"><img src="assets/object_reward.webp" srcset="assets/object_reward-640.webp 640w, assets/object_reward-1280.webp 1280w, assets/object_reward.webp 2367w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1224px) calc(50vw - 56px), 556px" decoding="async" width="2367" height="2400" alt="Object tracking reward versus GPU-hours per sequence for pick-and-place and in-hand rotation, comparing ContactForge with three baselines." loading="lazy"></a>
+            <figcaption>Object tracking rewards versus GPU time for pick-and-place (top) and in-hand rotation (bottom). Stars mark each method’s average time to termination.</figcaption>
+          </figure>
+          <div>
+            <figure>
+              <h3>Better contact-aware prediction</h3>
+              <a class="figure-button" href="assets/object_pose_error.webp" data-figure="assets/object_pose_error.webp" aria-label="Enlarge the object pose prediction error curves"><img src="assets/object_pose_error.webp" srcset="assets/object_pose_error-640.webp 640w, assets/object_pose_error-1280.webp 1280w, assets/object_pose_error.webp 2400w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1224px) calc(50vw - 56px), 556px" decoding="async" width="2400" height="1372" alt="Object pose prediction errors across training iterations, with contact modeling showing a sustained advantage for in-hand rotation." loading="lazy"></a>
+              <figcaption>Explicit contact modeling improves prediction accuracy, with a more persistent advantage in contact-rich in-hand rotation.</figcaption>
+            </figure>
+            </div>
+        </div>
+      </div></details>
+    </section>
+    <section class="section container" id="citation" aria-labelledby="citation-title">
+      <div class="section-heading"><h2 id="citation-title">Citation</h2></div>
+      <pre class="citation-code" tabindex="0" aria-label="BibTeX citation"><code>@article{liang2026contactforge,
+  title={ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model},
+  author={Liang, Lifang and Cui, Leiyao and Ruan, Lecheng and Zhao, Zihang},
+  journal={arXiv preprint arXiv:2612.11705},
+  year={2026}
+}</code></pre>
+    </section>
+  </main>
+  <footer class="container footer"><span>ContactForge · HEC Future Lab</span><a href="https://github.com/contactforge/contactforge.github.io">Website source</a></footer>
+  <dialog id="figure-dialog" aria-label="Expanded research figure">
+    <div class="dialog-toolbar"><a id="original-figure" href="assets/teaser.webp" target="_blank" rel="noopener">Open full-size image</a><button type="button" id="close-dialog" aria-label="Close expanded figure">Close <span aria-hidden="true">×</span></button></div>
+    <img id="expanded-figure" alt="">
+    <p>Open the full-size image to zoom in, or close to return to the page.</p>
+  </dialog>
+</body>
+</html>
